@@ -79,7 +79,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "iam_user" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-user-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-user-aws.git?ref=v1.1.0"
 
   # tf-label ID elements — drive the generated name/id and tags.
   namespace   = "eg"
@@ -99,7 +99,7 @@ label context from another atom via the `context` input:
 
 ```hcl
 module "iam_user" {
-  source  = "git::https://github.com/PlatformStackPulse/tf-atom-iam-user-aws.git?ref=v1.0.0"
+  source  = "git::https://github.com/PlatformStackPulse/tf-atom-iam-user-aws.git?ref=v1.1.0"
   context = module.label.context
   name    = "ci-deployer"
 }
